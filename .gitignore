@@ -1,0 +1,42 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pem
+*.key
+data/
+tmp/
+*.log
+PUBLIC_VALIDATION_REPORT.json
+
+
+dev-normal-batch.json
+PREFLIGHT_REPORT.json
+
+# Additional security
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.secret
+secrets/
+dev_keys/
+
+# Dependencies and cache
+node_modules/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Docker images and archives
+*.tar
+*.tar.gz
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+Thumbs.db
+.DS_Store

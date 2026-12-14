@@ -1,0 +1,1 @@
+[{"targets":["api:9101"],"labels":{"service":"api","source":"node-exporter"}}]

@@ -1,0 +1,11 @@
+groups:
+  - name: desktop-netdev
+    interval: 5s
+    rules:
+      # Conserve le job et la source. Les octets viennent du noyau Linux.
+      - record: container_network_receive_bytes_total
+        expr: |
+          node_network_receive_bytes_total{job="api-netdev"}
+          * on(service) group_left(container_label_com_docker_compose_project)
+          group by(service, container_label_com_docker_compose_project)
+            (container_start_time_seconds{job="cadvisor",service="api",container_label_com_docker_compose_project!=""})
